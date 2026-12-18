@@ -57,7 +57,7 @@
     "inf_sr": "9/10",
     "inf_mean_reward": 1340.28,
     "train_sec": 2139,
-    "train_min": 35.6,
+    "train_min": 35.7,
     "last_checkpoint": "model_499.pt",
     "last_checkpoint_iter": 499
   },
